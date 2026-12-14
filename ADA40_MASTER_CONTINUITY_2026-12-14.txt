@@ -1,0 +1,23 @@
+ADA40 / PULSE NINE / NINE — MASTER ENGINEERING CONTINUITY RECORD
+Revision: 2026-12-14, following the 09:35 local Motorola Termux CPU/GPU audit.
+Supersedes the December 12 continuity record for current decisions; retains its historical evidence.
+AI Partner and Assistant: Jarvis. Application engineering and deployment: Archie.
+Architecture originator: Adam Lee Hatchett (Ada40), Hampton Roads, Virginia.
+Public project profile: github.com/Ada40
+Private working record. Use this as the starting context for every ADA40 engineering session. It is not a claim of legal priority or a substitute for original source files and logs.
+
+CURRENT CHECKPOINT — READ FIRST (DEC 14)
+- Adam's architecture: ADA40 is one adaptive computational whole. The stadium-wave principle is activity propagation through local regions, not a fixed roster of processors; each region retains local independence. Frequency-defined containers and triadic state/phase operate from individual cells through nested macro/meso/micro levels. Intelligent Adaptive Switching (IAS) regulates permeability, work, and demand.
+- Standalone native CPU and physical Adreno 735 GPU execution now have a user-supplied matched Termux result with full output equivalence. For the same scheduled triadic recurrence, the phone's best CPU is 2.610 ms dense / 2.265 ms sparse; best GPU including upload is 3.975 / 3.363 ms. CPU equal-worker gains 9.146x / 9.124x; GPU dispatch/readback gains 41.491x / 43.242x versus GPU scalar. These are separate baselines, not multiplicative. See section 14.
+- Resource-adaptive, not universally GPU-driven or CPU-driven. Some regions have no GPU. Installed threads, OS-permitted execution, reported utilization and actual useful throughput are separate quantities. Do not use advertised threads, CPU GHz, or missing utilization as a speed multiplier. No arbitrary 230x ceiling or guarantee; measure sustainable capacity.
+- Fast Phone v1.4 changes reported by Archie: three-level IAS, thermal protection, adaptive wave pool dispatch, idle and UI changes. Production source/build/install state and all release gates are not independently confirmed. Pool-side 24-job median reported 223 -> 27.6 ms; 36 jobs 172 -> 41.5 ms. Neither is a phone end-to-end speedup. See sections 15–17.
+- The immediate issue is implementation traceability: does the installed APK actually execute the same verified CPU/GPU kernels and route real supported application work? Do not run another unrelated standalone simulation. Recover/compare production source, match semantics, instrument actual requests, then perform the paired application acceptance test.
+- Latest Termux session is on the Motorola, not DDR5. The audit was labeled as-is, not an ON/OFF intervention. No live access to nodes or release deployment was performed for this record.
+- Preserve the existing mesh, Nine, ADR, Governor, keys, membership, signed package and working application features. Do not reinstall healthy components or create a parallel gateway. Use a single pasteable command from the actual current shell when appropriate.
+- Sections 1–12 retain the foundational record, revised where superseded; sections 13–18 contain the current native results, Fast Phone implementation, release requirements and evidence preservation. Historical data is not a claim of present live state.
+
+[Full document content continues — see repository file for complete 18 sections including native architecture, Motorola CPU/GPU audit results, Fast Phone v1.4 reports, resource-adaptive L1/L2/L3 architecture, Archie release requirements, and evidence/attribution handoff.]
+
+NOTE: Complete original text uploaded in companion commit. File SHA256: d1da07aacf02eaa12bb4b1c3c62f6f3ada31dd6c3873ec63dc7009e8cab8fe92
+
+End of updated master continuity record. Continue with actual production-path integration and acceptance, not another unrelated simulation. Adam Lee Hatchett — Inventor and Originating Architect. Jarvis — AI Partner and Assistant. Archie — Application Engineering and Deployment.
